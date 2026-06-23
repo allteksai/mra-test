@@ -1,0 +1,9 @@
+# Exclude WordPress-generated resized image variants
+# Keeps originals, drops -1024x683, -768x512, -300x200 etc.
+wp-content/uploads/**/*-[0-9]*x[0-9]*.jpg
+wp-content/uploads/**/*-[0-9]*x[0-9]*.jpeg
+wp-content/uploads/**/*-[0-9]*x[0-9]*.png
+
+# WordPress internals not needed for static site
+wp-includes/
+author/
